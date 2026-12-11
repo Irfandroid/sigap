@@ -1,0 +1,12 @@
+.git
+.gitignore
+.github
+artifacts
+.pytest-tmp
+.venv
+tests
+eval
+samples
+scripts
+docs
+*.md
