@@ -1,4 +1,4 @@
-# SIGAP — voice-first operations agent for multi-outlet F&B
+﻿# SIGAP â€” voice-first operations agent for multi-outlet F&B
 
 Staff speak into a phone; the agent answers from the outlet's own data and SOPs, and hands the
 request to a human when it is not sure. Built as the working slice of a department-agent platform:
@@ -6,7 +6,7 @@ tool calling over business data, cited knowledge retrieval, per-staff context, h
 an evaluation harness that gates releases.
 
 Indonesian is the primary language. Numbers, prices, and policy thresholds always come from code
-and a database — never from the model.
+and a database â€” never from the model.
 
 ## What is actually implemented
 
@@ -48,19 +48,19 @@ python -m pytest
 ## Architecture
 
 ```
- mic ──► faster-whisper ──► transcript cleanup ──► intent router
-                                                        │
-                          ┌─────────────────────────────┼───────────────────────────┐
-                          ▼                             ▼                           ▼
+ mic â”€â”€â–º faster-whisper â”€â”€â–º transcript cleanup â”€â”€â–º intent router
+                                                        â”‚
+                          â”Œâ”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”¼â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”
+                          â–¼                             â–¼                           â–¼
                    business tools                 SOP retrieval                no match
               (SQLite: menu, recipe,        (BM25 + optional embeddings,     or weak evidence
-               stock, orders, session)       citations, dept filter)               │
-                          │                             │                           │
-                          └────────────► answer ────────┘                           │
-                                            │                                       ▼
-                                    confidence gate ────────────────────► handoff ticket
-                                            │                            (open queue, masked)
-                                            ▼
+               stock, orders, session)       citations, dept filter)               â”‚
+                          â”‚                             â”‚                           â”‚
+                          â””â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–º answer â”€â”€â”€â”€â”€â”€â”€â”€â”˜                           â”‚
+                                            â”‚                                       â–¼
+                                    confidence gate â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â–º handoff ticket
+                                            â”‚                            (open queue, masked)
+                                            â–¼
                                     JSONL trace: latency, tokens, cost, tools, PII-masked text
 ```
 
@@ -73,7 +73,7 @@ The planner is swappable:
 
 ## Measured, not claimed
 
-Golden set — 40 Indonesian requests across cost, stock, sales, quotes, SOP policy, handoff,
+Golden set â€” 40 Indonesian requests across cost, stock, sales, quotes, SOP policy, handoff,
 clarification. Run on this machine, offline planner:
 
 | Metric | Result |
@@ -85,11 +85,11 @@ clarification. Run on this machine, offline planner:
 | Clarification accuracy | 100% |
 | Latency p50 / p95 | 2 ms / 6 ms |
 
-Held-out set — 16 phrasings written after the agent worked, never used for tuning: same metrics,
+Held-out set â€” 16 phrasings written after the agent worked, never used for tuning: same metrics,
 100% across intent, tools, facts, handoff, clarification. Full tables and per-case answers:
 [`eval/report.md`](eval/report.md), [`eval/report-heldout.md`](eval/report-heldout.md).
 
-Voice fixtures — four Indonesian recordings through faster-whisper `base` (int8, CPU) plus the
+Voice fixtures â€” four Indonesian recordings through faster-whisper `base` (int8, CPU) plus the
 correction layer:
 
 | Metric | Result |
