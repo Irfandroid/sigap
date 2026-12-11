@@ -1,0 +1,29 @@
+id,outlet_id,created_at,channel,menu_id,qty,total_idr,status
+o001,kemang,2026-12-04T11:05, dine_in,nasi_goreng_kampung,2,64000,paid
+o002,kemang,2026-12-04T12:20,delivery,ayam_geprek,3,84000,paid
+o003,kemang,2026-12-05T10:40, dine_in,mie_goreng_jawa,1,27000,paid
+o004,kemang,2026-12-05T19:12, dine_in,rendang_daging,2,104000,paid
+o005,kemang,2026-12-06T12:00,delivery,sate_ayam_madura,4,140000,paid
+o006,kemang,2026-12-06T13:30, dine_in,es_kopi_susu,5,110000,paid
+o007,kemang,2026-12-07T11:15, dine_in,nasi_goreng_kampung,4,128000,paid
+o008,kemang,2026-12-07T18:45, dine_in,soto_betawi,2,76000,paid
+o009,kemang,2026-12-08T12:10,delivery,kentang_goreng,6,108000,paid
+o010,kemang,2026-12-08T20:00, dine_in,ayam_geprek,2,56000,paid
+o011,kemang,2026-12-09T11:30, dine_in,rendang_daging,1,52000,paid
+o012,kemang,2026-12-09T19:20,delivery,nasi_goreng_kampung,3,96000,paid
+o013,kemang,2026-12-10T10:50, dine_in,es_kopi_susu,4,88000,paid
+o014,kemang,2026-12-10T13:05, dine_in,mie_goreng_jawa,2,54000,paid
+o015,kemang,2026-12-10T20:15, dine_in,sate_ayam_madura,1,35000,void
+o016,senopati,2026-12-04T12:15, dine_in,rendang_daging,3,156000,paid
+o017,senopati,2026-12-05T12:40,delivery,ayam_geprek,5,140000,paid
+o018,senopati,2026-12-05T19:30, dine_in,nasi_goreng_kampung,2,64000,paid
+o019,senopati,2026-12-06T11:10, dine_in,es_kopi_susu,6,132000,paid
+o020,senopati,2026-12-06T20:05, dine_in,soto_betawi,4,152000,paid
+o021,senopati,2026-12-07T12:25,delivery,sate_ayam_madura,3,105000,paid
+o022,senopati,2026-12-07T18:50, dine_in,kentang_goreng,5,90000,paid
+o023,senopati,2026-12-08T11:45, dine_in,mie_goreng_jawa,3,81000,paid
+o024,senopati,2026-12-08T19:10, dine_in,nasi_goreng_kampung,5,160000,paid
+o025,senopati,2026-12-09T12:00,delivery,rendang_daging,2,104000,paid
+o026,senopati,2026-12-09T20:30, dine_in,ayam_geprek,6,168000,paid
+o027,senopati,2026-12-10T11:20, dine_in,es_kopi_susu,3,66000,paid
+o028,senopati,2026-12-10T19:40, dine_in,sate_ayam_madura,2,70000,paid

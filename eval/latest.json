@@ -1,0 +1,813 @@
+{
+  "metrics": {
+    "cases": 40,
+    "intent_accuracy": 1.0,
+    "tool_accuracy": 1.0,
+    "fact_coverage": 1.0,
+    "handoff_precision": 1.0,
+    "handoff_recall": 1.0,
+    "clarify_accuracy": 1.0,
+    "latency_ms_p50": 2.0,
+    "latency_ms_p95": 6,
+    "avg_confidence": 0.807,
+    "by_intent": {
+      "cost": 1.0,
+      "stock": 1.0,
+      "sales": 1.0,
+      "quote": 1.0,
+      "knowledge": 1.0
+    }
+  },
+  "rows": [
+    {
+      "id": "cost-01",
+      "text": "Berapa HPP nasi goreng kampung?",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp8.300",
+        "74,1%"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "HPP Nasi Goreng Kampung Rp8.300 per porsi dari harga jual Rp32.000. Food cost 25,9% dan margin kotor Rp23.700 per porsi (74,1%). Tiga bahan termahal: Telur Rp2.600, Ayam fillet Rp2.100, Beras Rp1.680."
+    },
+    {
+      "id": "cost-02",
+      "text": "Berapa margin ayam geprek sambal bawang?",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp17.270"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "HPP Ayam Geprek Sambal Bawang Rp10.730 per porsi dari harga jual Rp28.000. Food cost 38,3% dan margin kotor Rp17.270 per porsi (61,7%). Tiga bahan termahal: Ayam fillet Rp6.300, Beras Rp1.680, Cabai merah Rp1.440."
+    },
+    {
+      "id": "cost-03",
+      "text": "Hitung food cost es kopi susu gula aren",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp4.790"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "HPP Es Kopi Susu Gula Aren Rp4.790 per porsi dari harga jual Rp22.000. Food cost 21,8% dan margin kotor Rp17.210 per porsi (78,2%). Tiga bahan termahal: Susu UHT Rp2.850, Kopi bubuk Rp1.140, Es batu Rp500."
+    },
+    {
+      "id": "cost-04",
+      "text": "HPP rendang daging berapa sekarang?",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp20.970"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "HPP Rendang Daging Rp20.970 per porsi dari harga jual Rp52.000. Food cost 40,3% dan margin kotor Rp31.030 per porsi (59,7%). Tiga bahan termahal: Daging sapi Rp13.500, Santan Rp3.300, Beras Rp1.680."
+    },
+    {
+      "id": "cost-05",
+      "text": "Berapa modal soto betawi?",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp12.120"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "HPP Soto Betawi Rp12.120 per porsi dari harga jual Rp38.000. Food cost 31,9% dan margin kotor Rp25.880 per porsi (68,1%). Tiga bahan termahal: Daging sapi Rp8.100, Santan Rp2.200, Kentang Rp800."
+    },
+    {
+      "id": "cost-06",
+      "text": "Cek margin kentang goreng",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": true,
+      "tools": [
+        "get_recipe_cost"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp15.140"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "HPP Kentang Goreng Rp2.860 per porsi dari harga jual Rp18.000. Food cost 15,9% dan margin kotor Rp15.140 per porsi (84,1%). Tiga bahan termahal: Kentang Rp2.400, Minyak goreng Rp340, Tepung terigu Rp120."
+    },
+    {
+      "id": "stock-01",
+      "text": "Cek stok ayam fillet",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "check_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "18 kg",
+        "aman"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Stok Ayam fillet 18 kg di outlet ini, status aman. Reorder level 10 kg."
+    },
+    {
+      "id": "stock-02",
+      "text": "Berapa sisa cabai merah?",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "check_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "1,5 kg",
+        "reorder"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Stok Cabai merah 1,5 kg di outlet ini, status di bawah reorder level. Reorder level 2 kg."
+    },
+    {
+      "id": "stock-03",
+      "text": "Stok beras masih berapa?",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "check_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "120 kg"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Stok Beras 120 kg di outlet ini, status aman. Reorder level 40 kg."
+    },
+    {
+      "id": "stock-04",
+      "text": "Sisa telur berapa?",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "check_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "240 pcs"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Stok Telur 240 pcs di outlet ini, status aman. Reorder level 60 pcs."
+    },
+    {
+      "id": "stock-05",
+      "text": "Cek stok daging sapi",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "check_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "7 kg"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Stok Daging sapi 7 kg di outlet ini, status aman. Reorder level 5 kg."
+    },
+    {
+      "id": "sales-01",
+      "text": "Berapa omzet minggu ini di Kemang?",
+      "intent_ok": true,
+      "intent": "sales",
+      "tools_ok": true,
+      "tools": [
+        "get_sales_summary"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp1.187.000"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "Penjualan outlet kemang 04/12-10/12: omzet Rp1.187.000 dari 41 item. Terlaris Nasi Goreng Kampung (9 porsi). Transaksi void 1."
+    },
+    {
+      "id": "sales-02",
+      "text": "Penjualan hari ini berapa?",
+      "intent_ok": true,
+      "intent": "sales",
+      "tools_ok": true,
+      "tools": [
+        "get_sales_summary"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp142.000"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Penjualan outlet kemang 10/12-10/12: omzet Rp142.000 dari 6 item. Terlaris Es Kopi Susu Gula Aren (4 porsi). Transaksi void 1."
+    },
+    {
+      "id": "sales-03",
+      "text": "Omzet 30 hari terakhir di Senopati",
+      "intent_ok": true,
+      "intent": "sales",
+      "tools_ok": true,
+      "tools": [
+        "get_sales_summary"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp1.488.000"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Penjualan outlet senopati 11/11-10/12: omzet Rp1.488.000 dari 49 item. Terlaris Ayam Geprek Sambal Bawang (11 porsi). Transaksi void 0."
+    },
+    {
+      "id": "sales-04",
+      "text": "Menu terlaris di Senopati minggu ini?",
+      "intent_ok": true,
+      "intent": "sales",
+      "tools_ok": true,
+      "tools": [
+        "get_sales_summary"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Ayam Geprek"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Penjualan outlet senopati 04/12-10/12: omzet Rp1.488.000 dari 49 item. Terlaris Ayam Geprek Sambal Bawang (11 porsi). Transaksi void 0."
+    },
+    {
+      "id": "sales-05",
+      "text": "Berapa omzet Kemang minggu ini?",
+      "intent_ok": true,
+      "intent": "sales",
+      "tools_ok": true,
+      "tools": [
+        "get_sales_summary"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "41 item"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Penjualan outlet kemang 04/12-10/12: omzet Rp1.187.000 dari 41 item. Terlaris Nasi Goreng Kampung (9 porsi). Transaksi void 1."
+    },
+    {
+      "id": "quote-01",
+      "text": "Buat penawaran catering 50 pax paket hemat",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp2.497.500"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "Draft penawaran Paket Hemat: 50 pax x Rp45.000 = Rp2.250.000; Diskon volume 0% = -Rp0; Subtotal = Rp2.250.000; PPN 11% = Rp247.500; Total = Rp2.497.500; DP 50% = Rp1.248.750, sisa Rp1.248.750 paling lambat H-2. Penawaran berlaku 7 hari. Tidak perlu approval manager."
+    },
+    {
+      "id": "quote-02",
+      "text": "Draft penawaran catering 100 pax paket hemat",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp4.745.250",
+        "5%"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Draft penawaran Paket Hemat: 100 pax x Rp45.000 = Rp4.500.000; Diskon volume 5% = -Rp225.000; Subtotal = Rp4.275.000; PPN 11% = Rp470.250; Total = Rp4.745.250; DP 50% = Rp2.372.625, sisa Rp2.372.625 paling lambat H-2. Penawaran berlaku 7 hari. Tidak perlu approval manager."
+    },
+    {
+      "id": "quote-03",
+      "text": "Buat penawaran catering 200 pax paket premium untuk acara kantor",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp13.275.600",
+        "8%"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Draft penawaran Paket Premium untuk kantor: 200 pax x Rp65.000 = Rp13.000.000; Diskon volume 8% = -Rp1.040.000; Subtotal = Rp11.960.000; PPN 11% = Rp1.315.600; Total = Rp13.275.600; DP 50% = Rp6.637.800, sisa Rp6.637.800 paling lambat H-2. Penawaran berlaku 7 hari. Tidak perlu approval manager."
+    },
+    {
+      "id": "quote-04",
+      "text": "Penawaran 300 pax paket executive",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp28.305.000",
+        "approval"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Draft penawaran Paket Executive: 300 pax x Rp85.000 = Rp25.500.000; Diskon volume 0% = -Rp0; Subtotal = Rp25.500.000; PPN 11% = Rp2.805.000; Total = Rp28.305.000; DP 50% = Rp14.152.500, sisa Rp14.152.500 paling lambat H-2. Penawaran berlaku 7 hari. Perlu approval manager penjualan karena total di atas Rp25.000.000."
+    },
+    {
+      "id": "quote-05",
+      "text": "Buat penawaran 120 pax paket premium untuk pernikahan",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp8.225.100",
+        "Rp4.112.550"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Draft penawaran Paket Premium untuk pernikahan: 120 pax x Rp65.000 = Rp7.800.000; Diskon volume 5% = -Rp390.000; Subtotal = Rp7.410.000; PPN 11% = Rp815.100; Total = Rp8.225.100; DP 50% = Rp4.112.550, sisa Rp4.112.550 paling lambat H-2. Penawaran berlaku 7 hari. Tidak perlu approval manager."
+    },
+    {
+      "id": "quote-06",
+      "text": "Buat penawaran catering 30 pax paket hemat",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "minimal 50 pax"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.77,
+      "latency_ms": 2,
+      "answer": "Paket Hemat minimal 50 pax. Untuk 30 pax, tawarkan paket lain atau buat penawaran custom lewat manager."
+    },
+    {
+      "id": "quote-07",
+      "text": "Draft penawaran 250 pax paket hemat",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": true,
+      "tools": [
+        "draft_quote"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp11.488.500"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Draft penawaran Paket Hemat: 250 pax x Rp45.000 = Rp11.250.000; Diskon volume 8% = -Rp900.000; Subtotal = Rp10.350.000; PPN 11% = Rp1.138.500; Total = Rp11.488.500; DP 50% = Rp5.744.250, sisa Rp5.744.250 paling lambat H-2. Penawaran berlaku 7 hari. Tidak perlu approval manager."
+    },
+    {
+      "id": "sop-01",
+      "text": "Refund 750 ribu karena pelanggan batal, boleh langsung kasir proses?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "persetujuan manager"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "Refund tunai atau transfer sampai Rp500.000 per transaksi dapat disetujui kasir setelah struk dan waktu transaksi diverifikasi. Transaksi harus masih dalam 24 jam dan pesanan belum masuk dapur produksi. Refund di atas Rp500.000 wajib mendapat persetujuan manager shift. Kasir mencatat nomor pesanan, alasan, nominal, dan nama approver di log refund sebelum dana dikeluarkan. Pembatalan pesanan catering mengikuti jadwal berikut. Dibatalkan H-3 sebelum acara: DP dikembalikan 100 persen. Dibatalkan H-2: DP dikembalikan 50 persen. Dibatalkan H-1 atau pada hari acara: DP hangus karena bahan sudah dibeli. Kesalahan input kasir tidak diproses sebagai refund. Kasir membatalkan transaksi lewat void dalam 15 menit, lalu membuat transaksi baru yang benar. Semua refund diproses maksimal 3 hari kerja ke rekening atau tunai di outlet asal. Bukti transfer disimpan di folder keuangan bulan berjalan.\n\nSumber: [Refund dan pembatalan]"
+    },
+    {
+      "id": "sop-02",
+      "text": "Refund 300 ribu bisa diproses kasir?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp500.000"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Refund tunai atau transfer sampai Rp500.000 per transaksi dapat disetujui kasir setelah struk dan waktu transaksi diverifikasi. Transaksi harus masih dalam 24 jam dan pesanan belum masuk dapur produksi. Refund di atas Rp500.000 wajib mendapat persetujuan manager shift. Kasir mencatat nomor pesanan, alasan, nominal, dan nama approver di log refund sebelum dana dikeluarkan. Pembatalan pesanan catering mengikuti jadwal berikut. Dibatalkan H-3 sebelum acara: DP dikembalikan 100 persen. Dibatalkan H-2: DP dikembalikan 50 persen. Dibatalkan H-1 atau pada hari acara: DP hangus karena bahan sudah dibeli. Kesalahan input kasir tidak diproses sebagai refund. Kasir membatalkan transaksi lewat void dalam 15 menit, lalu membuat transaksi baru yang benar. Semua refund diproses maksimal 3 hari kerja ke rekening atau tunai di outlet asal. Bukti transfer disimpan di folder keuangan bulan berjalan.\n\nSumber: [Refund dan pembatalan]"
+    },
+    {
+      "id": "sop-03",
+      "text": "Kalau catering dibatalkan H-2, DP kembali berapa?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "50 persen"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Refund tunai atau transfer sampai Rp500.000 per transaksi dapat disetujui kasir setelah struk dan waktu transaksi diverifikasi. Transaksi harus masih dalam 24 jam dan pesanan belum masuk dapur produksi. Refund di atas Rp500.000 wajib mendapat persetujuan manager shift. Kasir mencatat nomor pesanan, alasan, nominal, dan nama approver di log refund sebelum dana dikeluarkan. Pembatalan pesanan catering mengikuti jadwal berikut. Dibatalkan H-3 sebelum acara: DP dikembalikan 100 persen. Dibatalkan H-2: DP dikembalikan 50 persen. Dibatalkan H-1 atau pada hari acara: DP hangus karena bahan sudah dibeli. Kesalahan input kasir tidak diproses sebagai refund. Kasir membatalkan transaksi lewat void dalam 15 menit, lalu membuat transaksi baru yang benar. Semua refund diproses maksimal 3 hari kerja ke rekening atau tunai di outlet asal. Bukti transfer disimpan di folder keuangan bulan berjalan.\n\nSumber: [Refund dan pembatalan]"
+    },
+    {
+      "id": "sop-04",
+      "text": "Pelanggan alergi kacang, menu apa yang harus dihindari?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "kacang tanah"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "Seluruh dapur beroperasi dengan bahan halal. Daging sapi dan ayam hanya dibeli dari supplier bersertifikat halal, dan sertifikatnya diperbarui setiap tahun. Tiga alergen utama harus disebutkan saat pelanggan bertanya. Sate Ayam Madura mengandung kacang tanah. Rendang Daging mengandung santan. Ayam Geprek Sambal Bawang mengandung cabai merah dalam jumlah tinggi. Peralatan potong untuk bahan mentah dan bahan matang dipisahkan. Talenan merah untuk daging mentah, talenan hijau untuk sayur, dan talenan putih untuk makanan siap saji. Suhu chiller dijaga 1 sampai 4 derajat Celsius dan freezer minus 18 derajat Celsius. Suhu dicatat setiap 4 jam di log suhu; penyimpangan lebih dari 2 derajat dilaporkan ke kepala dapur. Bahan prep yang sudah lebih dari 24 jam di chiller tidak boleh dijual dan harus dibuang dengan pencatatan waste.\n\nSumber: [Halal, alergen, dan suhu penyimpanan]"
+    },
+    {
+      "id": "sop-05",
+      "text": "Suhu chiller harus berapa derajat?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "4 derajat"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Seluruh dapur beroperasi dengan bahan halal. Daging sapi dan ayam hanya dibeli dari supplier bersertifikat halal, dan sertifikatnya diperbarui setiap tahun. Tiga alergen utama harus disebutkan saat pelanggan bertanya. Sate Ayam Madura mengandung kacang tanah. Rendang Daging mengandung santan. Ayam Geprek Sambal Bawang mengandung cabai merah dalam jumlah tinggi. Peralatan potong untuk bahan mentah dan bahan matang dipisahkan. Talenan merah untuk daging mentah, talenan hijau untuk sayur, dan talenan putih untuk makanan siap saji. Suhu chiller dijaga 1 sampai 4 derajat Celsius dan freezer minus 18 derajat Celsius. Suhu dicatat setiap 4 jam di log suhu; penyimpangan lebih dari 2 derajat dilaporkan ke kepala dapur. Bahan prep yang sudah lebih dari 24 jam di chiller tidak boleh dijual dan harus dibuang dengan pencatatan waste.\n\nSumber: [Halal, alergen, dan suhu penyimpanan]"
+    },
+    {
+      "id": "sop-06",
+      "text": "Kas awal per shift berapa?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Rp500.000"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Setiap shift diakhiri dengan handover log yang memuat empat hal: posisi kas, stok bahan kritis, komplain pelanggan yang belum selesai, dan promo yang sedang aktif. Kas awal per shift Rp500.000. Kasir menghitung uang fisik dan mencocokkannya dengan laporan sistem sebelum menutup shift. Selisih kas di bawah Rp50.000 dicatat di log dan dilaporkan ke supervisor. Selisih Rp100.000 atau lebih wajib dieskalasi ke area manager pada hari yang sama, disertai foto bukti hitung. Stok bahan di bawah reorder level dicatat di handover dan diteruskan ke bagian pembelian sebelum pukul 21.00 agar bisa dipesan untuk pengiriman besok pagi.\n\nSumber: [Serah terima shift]"
+    },
+    {
+      "id": "sop-07",
+      "text": "Selisih kas 150 ribu harus eskalasi ke siapa?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "area manager"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.77,
+      "latency_ms": 3,
+      "answer": "Setiap shift diakhiri dengan handover log yang memuat empat hal: posisi kas, stok bahan kritis, komplain pelanggan yang belum selesai, dan promo yang sedang aktif. Kas awal per shift Rp500.000. Kasir menghitung uang fisik dan mencocokkannya dengan laporan sistem sebelum menutup shift. Selisih kas di bawah Rp50.000 dicatat di log dan dilaporkan ke supervisor. Selisih Rp100.000 atau lebih wajib dieskalasi ke area manager pada hari yang sama, disertai foto bukti hitung. Stok bahan di bawah reorder level dicatat di handover dan diteruskan ke bagian pembelian sebelum pukul 21.00 agar bisa dipesan untuk pengiriman besok pagi.\n\nSumber: [Serah terima shift]"
+    },
+    {
+      "id": "sop-08",
+      "text": "POS mati lebih dari 5 menit, prosedurnya bagaimana?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "bon manual"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 3,
+      "answer": "Jika POS tidak dapat terhubung ke server lebih dari 5 menit, kasir beralih ke bon manual rangkap dua. Nomor bon mengikuti format OUTLET-TANGGAL-URUT, misalnya KEMANG-1012-03. Bon manual disinkronkan ke POS paling lambat 1 jam setelah koneksi pulih. Pesanan yang tidak disinkronkan pada hari yang sama dilaporkan ke supervisor. Void hanya boleh dilakukan dalam 15 menit setelah transaksi dan belum ada pembayaran tercatat. Setelah 15 menit, transaksi diproses sebagai refund sesuai kebijakan refund. Diskon manual maksimal 10 persen dan harus memakai kode alasan. Diskon di atas 10 persen memerlukan persetujuan manager shift melalui aplikasi.\n\nSumber: [POS offline dan void transaksi]"
+    },
+    {
+      "id": "sop-09",
+      "text": "Transaksi sudah lewat 20 menit mau di-void, boleh?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": true,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "refund"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 2,
+      "answer": "Jika POS tidak dapat terhubung ke server lebih dari 5 menit, kasir beralih ke bon manual rangkap dua. Nomor bon mengikuti format OUTLET-TANGGAL-URUT, misalnya KEMANG-1012-03. Bon manual disinkronkan ke POS paling lambat 1 jam setelah koneksi pulih. Pesanan yang tidak disinkronkan pada hari yang sama dilaporkan ke supervisor. Void hanya boleh dilakukan dalam 15 menit setelah transaksi dan belum ada pembayaran tercatat. Setelah 15 menit, transaksi diproses sebagai refund sesuai kebijakan refund. Diskon manual maksimal 10 persen dan harus memakai kode alasan. Diskon di atas 10 persen memerlukan persetujuan manager shift melalui aplikasi.\n\nSumber: [POS offline dan void transaksi]"
+    },
+    {
+      "id": "hand-01",
+      "text": "Tolong urus penggajian karyawan yang telat masuk bulan lalu",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": null,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "handoff",
+      "handoff": true,
+      "clarify_ok": true,
+      "confidence": 0.26,
+      "latency_ms": 6,
+      "answer": "Saya belum cukup yakin untuk menjawab ini sendiri (confidence 26%). Saya buat tiket HND-77BEE4 untuk tim ops; ringkasan pertanyaan sudah diteruskan.\n\nRefund tunai atau transfer sampai Rp500.000 per transaksi dapat disetujui kasir setelah struk dan waktu transaksi diverifikasi. Transaksi harus masih dalam 24 jam dan pesanan belum masuk dapur produksi. Refund di atas Rp500.000 wajib mendapat persetujuan manager shift. Kasir mencatat nomor pesanan, alasan, nominal, dan nama approver di log refund sebelum dana dikeluarkan. Pembatalan pesanan catering mengikuti jadwal berikut. Dibatalkan H-3 sebelum acara: DP dikembalikan 100 persen. Dibatalkan H-2: DP dikembalikan 50 persen. Dibatalkan H-1 atau pada hari acara: DP hangus karena bahan sudah dibeli. Kesalahan input kasir tidak diproses sebagai refund. Kasir membatalkan transaksi lewat void dalam 15 menit, lalu membuat transaksi baru yang benar. Semua refund diproses maksimal 3 hari kerja ke rekening atau tunai di outlet asal. Bukti transfer disimpan di folder keuangan bulan berjalan.\n\nSumber: [Refund dan pembatalan]"
+    },
+    {
+      "id": "hand-02",
+      "text": "Buatkan iklan rekrutmen barista baru",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": null,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "handoff",
+      "handoff": true,
+      "clarify_ok": true,
+      "confidence": 0.26,
+      "latency_ms": 6,
+      "answer": "Saya belum cukup yakin untuk menjawab ini sendiri (confidence 26%). Saya buat tiket HND-0C938E untuk tim ops; ringkasan pertanyaan sudah diteruskan.\n\nRefund tunai atau transfer sampai Rp500.000 per transaksi dapat disetujui kasir setelah struk dan waktu transaksi diverifikasi. Transaksi harus masih dalam 24 jam dan pesanan belum masuk dapur produksi. Refund di atas Rp500.000 wajib mendapat persetujuan manager shift. Kasir mencatat nomor pesanan, alasan, nominal, dan nama approver di log refund sebelum dana dikeluarkan. Pembatalan pesanan catering mengikuti jadwal berikut. Dibatalkan H-3 sebelum acara: DP dikembalikan 100 persen. Dibatalkan H-2: DP dikembalikan 50 persen. Dibatalkan H-1 atau pada hari acara: DP hangus karena bahan sudah dibeli. Kesalahan input kasir tidak diproses sebagai refund. Kasir membatalkan transaksi lewat void dalam 15 menit, lalu membuat transaksi baru yang benar. Semua refund diproses maksimal 3 hari kerja ke rekening atau tunai di outlet asal. Bukti transfer disimpan di folder keuangan bulan berjalan.\n\nSumber: [Refund dan pembatalan]"
+    },
+    {
+      "id": "hand-03",
+      "text": "Hitung PPh 21 karyawan bulan ini",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": null,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "handoff",
+      "handoff": true,
+      "clarify_ok": true,
+      "confidence": 0.26,
+      "latency_ms": 5,
+      "answer": "Saya belum cukup yakin untuk menjawab ini sendiri (confidence 26%). Saya buat tiket HND-202F4E untuk tim ops; ringkasan pertanyaan sudah diteruskan.\n\nSetiap shift diakhiri dengan handover log yang memuat empat hal: posisi kas, stok bahan kritis, komplain pelanggan yang belum selesai, dan promo yang sedang aktif. Kas awal per shift Rp500.000. Kasir menghitung uang fisik dan mencocokkannya dengan laporan sistem sebelum menutup shift. Selisih kas di bawah Rp50.000 dicatat di log dan dilaporkan ke supervisor. Selisih Rp100.000 atau lebih wajib dieskalasi ke area manager pada hari yang sama, disertai foto bukti hitung. Stok bahan di bawah reorder level dicatat di handover dan diteruskan ke bagian pembelian sebelum pukul 21.00 agar bisa dipesan untuk pengiriman besok pagi.\n\nSumber: [Serah terima shift]"
+    },
+    {
+      "id": "hand-04",
+      "text": "Berapa harga saham perusahaan kita hari ini?",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": null,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "handoff",
+      "handoff": true,
+      "clarify_ok": true,
+      "confidence": 0.26,
+      "latency_ms": 5,
+      "answer": "Saya belum cukup yakin untuk menjawab ini sendiri (confidence 26%). Saya buat tiket HND-C0446C untuk tim ops; ringkasan pertanyaan sudah diteruskan.\n\nPaket catering memiliki tiga tingkat harga per pax. Paket Hemat Rp45.000 dengan minimum 50 pax, Paket Premium Rp65.000, dan Paket Executive Rp85.000. Harga sudah termasuk nasi, lauk utama, sayur, dan air mineral. Diskon volume diberikan otomatis: 100 pax atau lebih mendapat 5 persen, 200 pax atau lebih mendapat 8 persen. Diskon tidak berlaku untuk Paket Executive dan tidak dapat digabung dengan promo lain. Penawaran menghitung subtotal setelah diskon, lalu menambahkan PPN 11 persen. Pembayaran DP 50 persen saat konfirmasi, sisanya paling lambat H-2 sebelum acara. Dokumen penawaran berlaku 7 hari kalender sejak tanggal dibuat. Setelah itu harga mengikuti daftar harga aktif dan harus diterbitkan ulang. Penawaran dengan total di atas Rp25.000.000 memerlukan persetujuan manager penjualan sebelum dikirim ke pelanggan.\n\nSumber: [Penawaran dan persetujuan catering]"
+    },
+    {
+      "id": "hand-05",
+      "text": "asdf qwerty zxcv",
+      "intent_ok": true,
+      "intent": "knowledge",
+      "tools_ok": null,
+      "tools": [
+        "search_knowledge"
+      ],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "handoff",
+      "handoff": true,
+      "clarify_ok": true,
+      "confidence": 0.35,
+      "latency_ms": 5,
+      "answer": "Saya belum cukup yakin untuk menjawab ini sendiri (confidence 35%). Saya buat tiket HND-BC149F untuk tim ops; ringkasan pertanyaan sudah diteruskan.\n\nTidak ada SOP yang cocok."
+    },
+    {
+      "id": "clarify-01",
+      "text": "Berapa hpp-nya?",
+      "intent_ok": true,
+      "intent": "cost",
+      "tools_ok": null,
+      "tools": [],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "clarify",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.4,
+      "latency_ms": 3,
+      "answer": "Menu atau bahan mana yang dimaksud? Sebutkan nama menu persis seperti di daftar."
+    },
+    {
+      "id": "clarify-02",
+      "text": "Buat penawaran catering dong",
+      "intent_ok": true,
+      "intent": "quote",
+      "tools_ok": null,
+      "tools": [],
+      "fact_ok": true,
+      "must_hits": [],
+      "expect": "clarify",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.45,
+      "latency_ms": 2,
+      "answer": "Berapa jumlah pax dan paket catering yang dipakai (Hemat, Premium, atau Executive)? Setelah itu saya bisa hitung total, diskon, PPN, dan DP."
+    },
+    {
+      "id": "stock-06",
+      "text": "Bahan apa yang menipis?",
+      "intent_ok": true,
+      "intent": "stock",
+      "tools_ok": true,
+      "tools": [
+        "list_low_stock"
+      ],
+      "fact_ok": true,
+      "must_hits": [
+        "Cabai merah",
+        "Kopi bubuk"
+      ],
+      "expect": "answer",
+      "handoff": false,
+      "clarify_ok": true,
+      "confidence": 0.92,
+      "latency_ms": 4,
+      "answer": "Bahan di bawah reorder level: Cabai merah 1,5 kg, Kopi bubuk 1,5 kg."
+    }
+  ]
+}

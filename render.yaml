@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: sigap
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz
+    envVars:
+      - key: SIGAP_LLM
+        value: offline
+      - key: SIGAP_CONFIDENCE
+        value: "0.55"

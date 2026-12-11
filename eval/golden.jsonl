@@ -1,0 +1,40 @@
+﻿{"id":"cost-01","text":"Berapa HPP nasi goreng kampung?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp8.300","74,1%"],"expect":"answer"}
+{"id":"cost-02","text":"Berapa margin ayam geprek sambal bawang?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp17.270"],"expect":"answer"}
+{"id":"cost-03","text":"Hitung food cost es kopi susu gula aren","intent":"cost","tools":["get_recipe_cost"],"must":["Rp4.790"],"expect":"answer"}
+{"id":"cost-04","text":"HPP rendang daging berapa sekarang?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp20.970"],"expect":"answer"}
+{"id":"cost-05","text":"Berapa modal soto betawi?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp12.120"],"expect":"answer"}
+{"id":"cost-06","text":"Cek margin kentang goreng","intent":"cost","tools":["get_recipe_cost"],"must":["Rp15.140"],"expect":"answer"}
+{"id":"stock-01","text":"Cek stok ayam fillet","intent":"stock","tools":["check_stock"],"must":["18 kg","aman"],"expect":"answer"}
+{"id":"stock-02","text":"Berapa sisa cabai merah?","intent":"stock","tools":["check_stock"],"must":["1,5 kg","reorder"],"expect":"answer"}
+{"id":"stock-03","text":"Stok beras masih berapa?","intent":"stock","tools":["check_stock"],"must":["120 kg"],"expect":"answer"}
+{"id":"stock-04","text":"Sisa telur berapa?","intent":"stock","tools":["check_stock"],"must":["240 pcs"],"expect":"answer"}
+{"id":"stock-05","text":"Cek stok daging sapi","intent":"stock","tools":["check_stock"],"must":["7 kg"],"expect":"answer"}
+{"id":"sales-01","text":"Berapa omzet minggu ini di Kemang?","intent":"sales","tools":["get_sales_summary"],"must":["Rp1.187.000"],"expect":"answer"}
+{"id":"sales-02","text":"Penjualan hari ini berapa?","intent":"sales","tools":["get_sales_summary"],"must":["Rp142.000"],"expect":"answer"}
+{"id":"sales-03","text":"Omzet 30 hari terakhir di Senopati","intent":"sales","tools":["get_sales_summary"],"must":["Rp1.488.000"],"expect":"answer","outlet":"senopati"}
+{"id":"sales-04","text":"Menu terlaris di Senopati minggu ini?","intent":"sales","tools":["get_sales_summary"],"must":["Ayam Geprek"],"expect":"answer","outlet":"senopati"}
+{"id":"sales-05","text":"Berapa omzet Kemang minggu ini?","intent":"sales","tools":["get_sales_summary"],"must":["41 item"],"expect":"answer"}
+{"id":"quote-01","text":"Buat penawaran catering 50 pax paket hemat","intent":"quote","tools":["draft_quote"],"must":["Rp2.497.500"],"expect":"answer"}
+{"id":"quote-02","text":"Draft penawaran catering 100 pax paket hemat","intent":"quote","tools":["draft_quote"],"must":["Rp4.745.250","5%"],"expect":"answer"}
+{"id":"quote-03","text":"Buat penawaran catering 200 pax paket premium untuk acara kantor","intent":"quote","tools":["draft_quote"],"must":["Rp13.275.600","8%"],"expect":"answer"}
+{"id":"quote-04","text":"Penawaran 300 pax paket executive","intent":"quote","tools":["draft_quote"],"must":["Rp28.305.000","approval"],"expect":"answer"}
+{"id":"quote-05","text":"Buat penawaran 120 pax paket premium untuk pernikahan","intent":"quote","tools":["draft_quote"],"must":["Rp8.225.100","Rp4.112.550"],"expect":"answer"}
+{"id":"quote-06","text":"Buat penawaran catering 30 pax paket hemat","intent":"quote","tools":["draft_quote"],"must":["minimal 50 pax"],"expect":"answer"}
+{"id":"quote-07","text":"Draft penawaran 250 pax paket hemat","intent":"quote","tools":["draft_quote"],"must":["Rp11.488.500"],"expect":"answer"}
+{"id":"sop-01","text":"Refund 750 ribu karena pelanggan batal, boleh langsung kasir proses?","intent":"knowledge","tools":["search_knowledge"],"must":["persetujuan manager"],"expect":"answer"}
+{"id":"sop-02","text":"Refund 300 ribu bisa diproses kasir?","intent":"knowledge","tools":["search_knowledge"],"must":["Rp500.000"],"expect":"answer"}
+{"id":"sop-03","text":"Kalau catering dibatalkan H-2, DP kembali berapa?","intent":"knowledge","tools":["search_knowledge"],"must":["50 persen"],"expect":"answer"}
+{"id":"sop-04","text":"Pelanggan alergi kacang, menu apa yang harus dihindari?","intent":"knowledge","tools":["search_knowledge"],"must":["kacang tanah"],"expect":"answer"}
+{"id":"sop-05","text":"Suhu chiller harus berapa derajat?","intent":"knowledge","tools":["search_knowledge"],"must":["4 derajat"],"expect":"answer"}
+{"id":"sop-06","text":"Kas awal per shift berapa?","intent":"knowledge","tools":["search_knowledge"],"must":["Rp500.000"],"expect":"answer"}
+{"id":"sop-07","text":"Selisih kas 150 ribu harus eskalasi ke siapa?","intent":"knowledge","tools":["search_knowledge"],"must":["area manager"],"expect":"answer"}
+{"id":"sop-08","text":"POS mati lebih dari 5 menit, prosedurnya bagaimana?","intent":"knowledge","tools":["search_knowledge"],"must":["bon manual"],"expect":"answer"}
+{"id":"sop-09","text":"Transaksi sudah lewat 20 menit mau di-void, boleh?","intent":"knowledge","tools":["search_knowledge"],"must":["refund"],"expect":"answer"}
+{"id":"hand-01","text":"Tolong urus penggajian karyawan yang telat masuk bulan lalu","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"hand-02","text":"Buatkan iklan rekrutmen barista baru","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"hand-03","text":"Hitung PPh 21 karyawan bulan ini","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"hand-04","text":"Berapa harga saham perusahaan kita hari ini?","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"hand-05","text":"asdf qwerty zxcv","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"clarify-01","text":"Berapa hpp-nya?","intent":"cost","tools":[],"must":[],"expect":"clarify"}
+{"id":"clarify-02","text":"Buat penawaran catering dong","intent":"quote","tools":[],"must":[],"expect":"clarify"}
+{"id":"stock-06","text":"Bahan apa yang menipis?","intent":"stock","tools":["list_low_stock"],"must":["Cabai merah","Kopi bubuk"],"expect":"answer"}

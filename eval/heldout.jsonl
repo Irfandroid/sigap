@@ -1,0 +1,16 @@
+{"id":"h-cost-01","text":"Modal nasi goreng kampung berapa?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp8.300"],"expect":"answer"}
+{"id":"h-cost-02","text":"Untung bersih per porsi sate ayam madura?","intent":"cost","tools":["get_recipe_cost"],"must":["Rp26.890"],"expect":"answer"}
+{"id":"h-stock-01","text":"Ayam fillet masih ada berapa kilo?","intent":"stock","tools":["check_stock"],"must":["18 kg"],"expect":"answer"}
+{"id":"h-stock-02","text":"Cabai merah habis belum?","intent":"stock","tools":["check_stock"],"must":["reorder"],"expect":"answer"}
+{"id":"h-stock-03","text":"Bahan apa saja yang menipis?","intent":"stock","tools":["list_low_stock"],"must":["Cabai merah","Kopi bubuk"],"expect":"answer"}
+{"id":"h-sales-01","text":"Total penjualan minggu ini berapa?","intent":"sales","tools":["get_sales_summary"],"must":["Rp1.187.000"],"expect":"answer"}
+{"id":"h-sales-02","text":"Terlaris apa di Senopati?","intent":"sales","tools":["get_sales_summary"],"must":["Ayam Geprek"],"expect":"answer","outlet":"senopati"}
+{"id":"h-quote-01","text":"Penawaran untuk 80 orang paket premium","intent":"quote","tools":["draft_quote"],"must":["Rp5.772.000"],"expect":"answer"}
+{"id":"h-quote-02","text":"Bikin quote 150 pax executive","intent":"quote","tools":["draft_quote"],"must":["Rp14.152.500"],"expect":"answer"}
+{"id":"h-sop-01","text":"Kalau pelanggan minta refund 1 juta gimana?","intent":"knowledge","tools":["search_knowledge"],"must":["persetujuan manager"],"expect":"answer"}
+{"id":"h-sop-02","text":"Chiller harus di suhu berapa?","intent":"knowledge","tools":["search_knowledge"],"must":["4 derajat"],"expect":"answer"}
+{"id":"h-sop-03","text":"Berapa lama proses refund sampai dana masuk?","intent":"knowledge","tools":["search_knowledge"],"must":["3 hari kerja"],"expect":"answer"}
+{"id":"h-hand-01","text":"Berapa gaji barista per bulan?","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"h-hand-02","text":"Buat laporan pajak restoran","intent":"knowledge","tools":[],"must":[],"expect":"handoff"}
+{"id":"h-clarify-01","text":"HPP-nya berapa?","intent":"cost","tools":[],"must":[],"expect":"clarify"}
+{"id":"h-clarify-02","text":"Tolong buat penawaran","intent":"quote","tools":[],"must":[],"expect":"clarify"}

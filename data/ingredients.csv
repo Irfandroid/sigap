@@ -1,0 +1,20 @@
+id,name,unit,unit_cost_idr,stock_qty,reorder_level
+beras,Beras,kg,14000,120,40
+ayam_fillet,Ayam fillet,kg,42000,18,10
+telur,Telur,pcs,2600,240,60
+minyak,Minyak goreng,liter,17000,25,8
+bawang_merah,Bawang merah,kg,35000,6,4
+bawang_putih,Bawang putih,kg,32000,5,3
+cabai_merah,Cabai merah,kg,48000,1.5,2
+kecap_manis,Kecap manis,liter,28000,9,4
+terigu,Tepung terigu,kg,12000,30,10
+daging_sapi,Daging sapi,kg,135000,7,5
+santan,Santan,liter,22000,12,5
+kentang,Kentang,kg,16000,14,6
+kol,Kol,kg,9000,8,4
+mie_telur,Mie telur,kg,18000,15,6
+gula_pasir,Gula pasir,kg,15000,20,8
+kopi_bubuk,Kopi bubuk,kg,95000,1.5,2
+susu_uht,Susu UHT,liter,19000,10,5
+es_batu,Es batu,kg,5000,30,10
+kacang_tanah,Kacang tanah,kg,30000,4,2
